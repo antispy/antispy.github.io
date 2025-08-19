@@ -1,2 +1,0 @@
-# antispy.github.io
-PrivicyPolicy
